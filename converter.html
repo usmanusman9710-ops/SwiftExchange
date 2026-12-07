@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwifExchange  | Currency Converter</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>SwiftExchange</h2>
+
+            <ul>
+                <li><a href="exchange.html">Home</a></li>
+                <li><a href="converter.html">Converter</a></li>
+                <li><a href="request.html">Exchange Request</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="converter-section">
+
+            <h1> Currency Converter</h1>
+
+            <p> Calculate currency conversions easily.</p>
+
+            <div class="converter-box">
+
+                <label for="amount">Enter amount</label>
+
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Enter amount"
+                    min="0"
+                    step="any"
+                >
+
+                <div class="currency-selection">
+
+        <div>
+            <label for="fromCurrency">From Currency</label>
+
+            <select id="fromCurrency">
+                <option value="NGN">Nigerian Naira (NGN)</option>
+                <option value="USD">US Dollar (USD)</option>
+                <option value="GBP">British Pound (GBP)</option>
+                <option value="EUR">Euro (EUR)</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="toCurrency">To Currency</label>
+
+            <select id="toCurrency">
+                <option value="USD">US Dollar (USD)</option>
+                <option value="NGN">Nigerian Naira (NGN)</option>
+                <option value="GBP">British Pound (GBP)</option>
+                <option value="EUR">Euro (EUR)</option>
+            </select>
+        </div>
+
+    </div>
+
+    <button id="convertBtn">Convert Currency</button>
+
+    <div id="result">
+        Your conversion result will appear here.
+    </div>
+
+            </div>
+        </section>
+    </main>
+    
+    <script src="JS/script.js"></script>
+</body>
+</html>
